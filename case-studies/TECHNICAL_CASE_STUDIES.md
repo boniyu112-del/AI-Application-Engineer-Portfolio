@@ -1,144 +1,59 @@
 # Technical Case Studies
 
-**Project:** Enterprise Multi-Site Automation Platform  
-**Document Status:** Private Portfolio Draft  
-**Publication:** Pending Employer Authorization
+**Project:** Enterprise Multi-Site Automation Platform
 
----
+This portfolio documents practical engineering experience
+from a multi-site automation project.
 
-# Case Study 1: Multi-Site Workflow Orchestration
+## Case Study 1: Multi-Site Workflow Orchestration
 
-## Problem
+[Read the detailed case study](WORKFLOW_ORCHESTRATION.md)
 
-Multiple operational environments required recurring automated
-workflows. Maintaining consistent execution while keeping
-site-specific processes independent introduced architectural
-complexity.
+Topics:
+- Independent execution environments
+- Workflow orchestration
+- Dynamic module loading
+- Batch scheduling
+- Failure isolation
 
-## Engineering Approach
+## Case Study 2: Reliability Engineering
 
-The implementations used dedicated execution entry points,
-Python-based orchestration, and dynamically loaded modules.
+[Read the detailed case study](RELIABILITY_ENGINEERING.md)
 
-This approach allowed individual environments to organize
-their workflow components without requiring every site
-to use an identical implementation.
+Topics:
+- Authentication and session management
+- Browser failure handling
+- Download reliability
+- Duplicate prevention
+- Operational diagnostics
 
-## Technologies
+## Case Study 3: Enterprise System Integration
 
-- Python
-- importlib
-- Selenium
-- Modular workflow design
+[Read the detailed case study](SYSTEM_INTEGRATION.md)
 
-## Engineering Outcome
+Topics:
+- Browser automation
+- Data processing
+- Excel reporting
+- Messaging integration
+- Execution-state management
 
-The architecture supported independent workflow execution
-and site-specific module organization.
+## Project Delivery
 
-The inspected runners demonstrate the use of dynamic module
-loading across multiple environments.
+[Read the Nine-Site Enterprise Automation Delivery Report](NINE_SITE_DELIVERY_REPORT.md)
 
-## Evidence Boundary
+## Evidence and Limitations
 
-This case is based on static inspection of selected runner files.
-It does not claim that all environments share one centralized
-scheduler or identical dependencies.
+[Read the Test Evidence Report](../docs/TEST_EVIDENCE.md)
 
----
+The independent demo test results are reported separately
+from historical production operational records.
 
-# Case Study 2: Idempotency and Batch State Management
+## Confidentiality
 
-## Problem
+All public material is limited to the employer-authorized
+sanitized scope.
 
-Recurring automation workflows may encounter duplicate
-execution when tasks are retried, interrupted, or restarted.
-
-This creates risks for data consistency and repeated operations.
-
-## Engineering Approach
-
-The inspected implementations contain mechanisms such as:
-
-- Batch identifiers
-- Execution locks
-- Persistent checkpoints
-- Sent-state records
-- Duplicate-prevention logic
-
-These mechanisms help distinguish new work from work that
-has already been claimed or completed.
-
-## Technologies
-
-- Python
-- JSON-based state persistence
-- SQLite in selected implementations
-- File-based execution controls
-
-## Engineering Outcome
-
-The design provides a foundation for controlled batch execution,
-state traceability, and safer handling of repeated operations.
-
-## Evidence Boundary
-
-The presence of these mechanisms has been identified through
-source inspection. Formal guarantees of exactly-once execution
-are not claimed.
-
----
-
-# Case Study 3: Production Failure Handling and Recovery
-
-## Problem
-
-Browser automation depends on external systems, authenticated
-sessions, page behavior, downloads, and network availability.
-
-Failures in these dependencies can interrupt long-running workflows.
-
-## Engineering Approach
-
-The inspected implementations include:
-
-- Authentication preflight checks
-- Manual login recovery mechanisms
-- Exception handling
-- Persistent execution state
-- Controlled task execution
-- Diagnostic logging
-
-These mechanisms help identify failures and reduce the risk
-of treating incomplete operations as successful.
-
-## Technologies
-
-- Python
-- Selenium
-- Exception handling
-- Persistent state management
-- Operational logging
-
-## Engineering Outcome
-
-The engineering approach emphasizes controlled execution,
-failure visibility, and recovery-oriented workflow design.
-
-## Evidence Boundary
-
-This case describes identified implementation patterns.
-No unsupported uptime, recovery-time, or success-rate metrics
-are asserted.
-
----
-
-# Confidentiality and Publication
-
-This document uses generalized technical descriptions.
-
-It excludes employer-owned source code, internal URLs,
-credentials, customer data, production configurations,
-and proprietary business rules.
-
-Public release requires appropriate authorization.
+No employer-owned production source code, credentials,
+customer data, internal URLs, production configurations,
+or proprietary business rules are included.

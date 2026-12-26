@@ -1,44 +1,72 @@
 # Enterprise Multi-Site Automation Platform
 
-**Python | Selenium | Pandas | Excel | Telegram API**
+**AI-Assisted Automation Engineering | Python | Selenium | Pandas | System Integration**
 
-> An enterprise automation engineering project focused on
-> multi-site workflow orchestration, data processing,
-> system integration, and operational reliability.
+A real-world enterprise automation engineering project
+covering eight coded automation environments and one
+additional reference environment.
 
-**Portfolio Status:** Private Working Draft  
-**Publication Status:** Pending Employer Authorization
+**Portfolio Status:** Employer-Authorized Sanitized Case Study
+**Development Approach:** AI-Assisted Software Engineering
+**Project Focus:** Workflow Automation | System Integration | Reliability Engineering
 
 ---
 
-## Project Overview
+## 1. Project Overview
 
-This project involved the development and maintenance of
-automated operational workflows across nine independent
-site environments.
+I participated in the requirements analysis, AI-assisted
+software development, implementation, testing, deployment,
+and ongoing operational maintenance of a multi-site
+enterprise automation platform.
 
-The platform integrated browser automation, data extraction,
-structured data processing, scheduled execution, reporting,
-and execution-state management.
+The project involved nine operational site environments,
+including eight coded automation environments and one
+reference environment.
 
-The engineering focus was to reduce repetitive manual work,
-improve workflow consistency, and handle real-world operational
-failures.
+The system automated recurring browser-based operational
+workflows, data extraction, processing, reporting,
+and external messaging integration.
 
-## Key Engineering Capabilities
+The engineering objective was to reduce repetitive manual
+work, improve workflow consistency, and strengthen
+operational reliability.
 
-- Multi-site workflow orchestration
-- Dynamic Python module loading
+## 2. My Engineering Contributions
+
+My responsibilities covered the engineering lifecycle:
+
+- Requirements analysis and workflow decomposition
+- AI-assisted programming and solution design
+- Python code modification and implementation
 - Selenium browser automation
-- Automated data extraction and processing
-- Excel report generation
-- Telegram reporting integration
-- Batch checkpoint management
-- Duplicate execution prevention
-- Authentication protection
-- Failure handling and recovery
+- Module integration and workflow orchestration
+- Functional testing and failure diagnosis
+- Deployment and operational verification
+- Production troubleshooting and maintenance
+- Reliability improvements and duplicate-prevention mechanisms
 
-## Technology Stack
+AI tools supported development activities.
+I remained responsible for requirements, implementation
+decisions, testing, deployment, and operational verification.
+
+## 3. Project Scope
+
+| Area | Description |
+|---|---|
+| Site environments | 8 coded environments + 1 reference environment |
+| Workflow automation | Independent and multi-stage workflows |
+| Data extraction | Browser-based data retrieval |
+| Data processing | Structured transformation and validation |
+| Reporting | Automated Excel generation |
+| Integration | Telegram reporting integration |
+| Execution control | Batch tracking and duplicate prevention |
+| Reliability | Authentication checks, failure handling and recovery |
+
+Implementations evolved independently.
+Not every environment used identical modules,
+dependencies, or execution sequences.
+
+## 4. Technology Stack
 
 | Category | Technologies |
 |---|---|
@@ -46,80 +74,93 @@ failures.
 | Browser Automation | Selenium |
 | Data Processing | Pandas |
 | Reporting | Excel |
-| Integration | Telegram API |
-| Module Management | Python importlib |
-| State Management | JSON, SQLite in selected implementations |
-| Portfolio Version Control | Git |
+| External Integration | Telegram API |
+| Dynamic Module Loading | Python importlib |
+| State Management | JSON and SQLite in selected implementations |
+| Version Control | Git |
+| Testing | Python unittest |
 
-## Architecture
+## 5. System Architecture
 
-The system uses dedicated execution entry points and
-modular workflow components.
+The platform combines independent execution entry points,
+workflow orchestration, browser automation,
+data processing, persistent execution state,
+and reporting integrations.
 
-Selected implementations use dynamic module loading
-to organize site-specific automation modules.
+See [System Architecture](architecture/system_architecture.md).
 
-See:
+## 6. Technical Case Studies
 
-- [System Architecture](docs/SYSTEM_ARCHITECTURE.md)
-- [Reliability Engineering](docs/RELIABILITY_ENGINEERING.md)
+Explore the engineering challenges and solutions:
 
-## Technical Case Studies
+- [Nine-Site Delivery Report](case-studies/NINE_SITE_DELIVERY_REPORT.md)
+- [Workflow Orchestration](case-studies/WORKFLOW_ORCHESTRATION.md)
+- [Reliability Engineering](case-studies/RELIABILITY_ENGINEERING.md)
+- [System Integration](case-studies/SYSTEM_INTEGRATION.md)
+- [Technical Case Studies](case-studies/TECHNICAL_CASE_STUDIES.md)
 
-Three engineering areas are covered:
+## 7. Independent Python Engineering Demo
 
-1. Multi-Site Workflow Orchestration
-2. Idempotency and Batch State Management
-3. Production Failure Handling and Recovery
+A separately authored demonstration using synthetic
+inventory data illustrates selected automation
+engineering principles.
 
-See [Technical Case Studies](case-studies/TECHNICAL_CASE_STUDIES.md).
+Features:
 
-## Engineering Experience
+- Allowlisted dynamic workflow loading
+- SQLite batch state management
+- Duplicate record removal
+- Batch-level duplicate prevention
+- Independent site state
+- Transaction rollback
 
-The project provided practical experience in:
+**Validation:** 6 automated tests passed.
 
-- Translating operational requirements into automated workflows
-- Integrating browser automation with data processing
-- Managing independent execution environments
-- Diagnosing production automation failures
-- Designing state and duplicate-prevention mechanisms
-- Maintaining long-running automation workflows
+The demonstration is independently authored
+and does not reproduce employer-owned production code.
 
-## Development Approach
+See [Demo Documentation](demo/README.md).
 
-The project involved AI-assisted software development
-combined with hands-on workflow analysis, implementation,
-debugging, testing, and operational verification.
+## 8. Testing and Operational Evidence
 
-The portfolio distinguishes AI-assisted development
-from autonomous AI agent development.
+The portfolio includes:
 
+- Six passing automated unit tests for the independent demo
+- Successful standalone demo execution
+- Recorded batch execution outcomes
+- Historical operational troubleshooting evidence
+- Documented testing boundaries and limitations
 
-## Independent Engineering Demo
+See [Test Evidence](docs/TEST_EVIDENCE.md).
 
-A standalone Python example using synthetic inventory data to demonstrate dynamic workflow loading, batch state management, duplicate prevention, site isolation, and transaction rollback.
+Production historical logs are not treated as
+a complete statistical reliability benchmark.
 
-- [Demo documentation](demo/README.md)
-- [Automation engine](demo/engine.py)
-- [Automated tests](demo/tests/test_engine.py)
+## 9. Confidentiality and Authorization
 
-Validation: 6 automated tests passed in the local demo environment.
+The original production project is employer-owned.
 
-The demo does not reproduce employer-owned production code or validate production system performance.
+This portfolio presents only sanitized engineering
+descriptions and evidence within the scope of
+written employer authorization.
 
-## Confidentiality
+It excludes employer-owned production source code,
+credentials, customer data, internal URLs,
+production configurations, and proprietary
+business rules.
 
-The original project is employer-owned.
+## 10. Professional Focus
 
-This portfolio repository is an independently prepared
-documentation project.
+**Target Roles:**
 
-It does not contain employer-owned production source code,
-credentials, customer data, internal URLs, production
-configurations, or proprietary business rules.
+- AI Application Engineer
+- Automation Engineer
+- Python Automation Developer
+- AI Integration Engineer
+- Workflow Automation Engineer
 
-Public release requires appropriate employer authorization.
+**Core Interests:**
 
----
-
-**Portfolio Focus:** AI Application Engineering | Automation Engineering | System Integration
+AI-assisted software engineering, enterprise automation,
+system integration, workflow orchestration,
+and operational reliability.

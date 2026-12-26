@@ -55,10 +55,17 @@ flowchart TB
     class X,T,G output
 ```
 
+## Project Scope
+
+- Eight coded automation environments.
+- One additional reference environment.
+- Seven inspected runners use dynamic module loading.
+- These figures describe different evidence categories
+  and should not be interpreted as identical counts.
+
 ## Architecture Notes
 
 - This diagram represents a conceptual site-level architecture.
-- Seven inspected runners use dynamic module loading.
 - Implementation details vary across environments.
 - A centralized scheduler is not assumed.
 
@@ -66,4 +73,4 @@ flowchart TB
 
 Based on selected static source inspection.
 No employer source code or production data is included.
-Public release requires appropriate authorization.
+Public presentation is authorized within the employer-approved sanitized scope.
